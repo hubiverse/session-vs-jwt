@@ -1,0 +1,21 @@
+{
+    "name": "session-vs-jwt",
+    "type": "module",
+    "scripts": {
+        "dev:session": "tsx watch src/session-app.ts",
+        "dev:jwt": "tsx watch src/jwt-app.ts",
+        "build": "tsc",
+        "start:session": "node dist/session-app.js",
+        "start:jwt": "node dist/jwt-app.js"
+    },
+    "dependencies": {
+        "@hono/node-server": "^1.19.12",
+        "hono": "^4.12.10",
+        "jose": "^6.2.2"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.17",
+        "tsx": "^4.7.1",
+        "typescript": "^5.8.3"
+    }
+}
